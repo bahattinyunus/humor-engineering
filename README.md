@@ -4,9 +4,6 @@
 
 # 🎭 Mizah Mühendisliği: İnce Zekânın ve Zarif Kelamın Anatomisi
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 > *"Mizah; zekânın zarafetle, kelimelerin tebessümle raks etmesidir. Güldürmek soytarıların, gülümsetmek ise zekâların işidir."*
 
 Bu eser, sıradan bir sohbeti unutulmaz bir anıya dönüştürmek, kelimelerin gücüyle insanların yüzünde ince bir tebessüm bırakmak isteyenler için kaleme alınmış kapsamlı bir külliyattır. Mizah bir rastlantı değil; muhatabı anlama, anı okuma, psikolojik dinamikleri çözme ve doğru kelimeyi tam vaktinde söyleme sanatıdır. Bu satırlar, bir zihnin kelamını nasıl keskinleştireceğinin, nükteyi nasıl bir yaşam tarzı ve kalkan haline getireceğinin sırlarını barındırır.
